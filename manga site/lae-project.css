@@ -1,0 +1,133 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+li{
+    font-family: "coustard";
+    font-size: medium;
+}
+
+
+.manga-cover{
+    
+    border-radius:1rem;
+    border-width:4px;
+    border-style:solid;
+    border-image:linear-gradient(to right,
+    #A4133C,#800F2F,#590D22) 1;
+    width: 40%;
+    object-fit: cover;
+    float:left;
+    margin-right: 50px;
+}
+
+.summary{
+ color:#590D22;
+ overflow-y: auto;
+ scroll-behavior: smooth;
+ max-height: 150px;
+ font-family: "gabriela";
+}
+
+.genre{
+    font-family: "jf";
+}
+
+.additional-information li{
+    font-family: "stoke";
+    font-size: medium;
+}
+
+
+.figures{
+    display: flex;
+    flex-direction: row;
+}
+
+.character-image{
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+}
+
+body{ 
+    font-size:large;
+    background:linear-gradient(
+    to bottom,
+    #FFF0F3,
+    #FFCCD5,
+    #FFB3C1,
+    #FF8FA3,
+    #FF758F,
+    #FF4D6D,
+    #C9184A,
+    #A4133C,
+    #800F2F,
+    #590D22
+    );
+}
+
+h1{
+    font-family: "new";
+}
+
+h2{
+    font-family: "cu";
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: 900;
+}
+
+h3{
+    font-family: "kurale";
+}
+
+@font-face{
+    font-family: "gabriela";
+    src: url("fonts/Gabriela-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "jf";
+    src: url("fonts/JacquesFrancois-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "stoke";
+    src: url("fonts/Stoke-Light.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "kurale";
+    src: url("fonts/Kurale-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "cu";
+    src: url("fonts/CormorantUpright-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "coustard";
+    src: url("fonts/Coustard-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "new";
+    src: url("fonts/LibreCaslonDisplay-Regular.ttf");
+}
+
+
+
+
+
+
